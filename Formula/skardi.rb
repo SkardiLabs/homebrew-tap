@@ -18,19 +18,19 @@ class Skardi < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/SkardiLabs/skardi/releases/download/v0.8.0/skardi-aarch64-apple-darwin.tar.gz"
-      sha256 "33e8e2792b861382e469fefd0fdbaa491a697e7aaa653bf668e17d1d4d38a773"
+      url "https://github.com/SkardiLabs/skardi/releases/download/v0.8.1/skardi-aarch64-apple-darwin.tar.gz"
+      sha256 "bb30546886d26ddd6f4c688c019c4006ba45610cf7a4258a55d7d682ef61d0cd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SkardiLabs/skardi/releases/download/v0.8.0/skardi-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "32cee1948ec31243f8b962eaefa827bfed9cc18ec4c0d6792a82d08d7bd1b445"
+      url "https://github.com/SkardiLabs/skardi/releases/download/v0.8.1/skardi-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4e02ab0998fb386e24cd83c6ba154c8546b76c3b77bdfed41db332c3a8a4428f"
     end
     on_arm do
-      url "https://github.com/SkardiLabs/skardi/releases/download/v0.8.0/skardi-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "91f309f2c124a8b1402c7f9e9a99b29059bd83da4fd1eab84bc341752aebc17e"
+      url "https://github.com/SkardiLabs/skardi/releases/download/v0.8.1/skardi-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "738d41a5b584ce6884d81b5662820dff18c65041787aacb113b891ffd4c72ba8"
     end
   end
 
